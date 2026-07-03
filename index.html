@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" href="assets/favicon.ico">
+  <title>Santiago Rada — Product Designer & Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,700;1,9..40,400&family=Syne:wght@700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- splash screen (pulsing sticker while the page loads) -->
+  <div class="splash" id="splash" aria-hidden="true">
+    <img class="splash__img" src="assets/sticker.png" alt="" onerror="this.style.display='none'" />
+  </div>
+
+  <!-- topbar + hero share one exact-100vh screen so the photo sits flush -->
+  <div class="hero-screen">
+
+  <!-- ===================== TOP BAR ===================== -->
+  <header class="topbar">
+    <div class="topbar__col">
+      <span class="mono">Portfolio</span>
+      <span class="mono dim">Design · Code · Teach</span>
+    </div>
+    <div class="topbar__col center mono">Santiago Rada</div>
+    <div class="topbar__col right">
+      <span class="mono">Buenos Aires</span>
+      <span class="mono dim">Argentina</span>
+    </div>
+  </header>
+
+  <!-- ===================== HERO ===================== -->
+  <section class="hero" id="top">
+    <div class="hero__topline">
+      <div class="brand">
+        <span class="brand__name">Santiago<br />Rada</span>
+      </div>
+      <span class="mono dim">Portfolio</span>
+    </div>
+
+    <div class="hero__headline">
+      <h1>
+        <span class="line">PRODUCT</span>
+        <span class="line">DESIGNER</span>
+        <span class="line accent">&amp; DEV</span>
+      </h1>
+    </div>
+
+    <div class="hero__intro">
+      <p>Diseño y construyo productos digitales de punta a punta: investigación,
+        interfaz, y código. Más de una década transformando ideas en productos
+        que escalan.</p>
+      <p>UX/UI, desarrollo frontend y educación. Ayudo a marcas y equipos a
+        crear experiencias claras, útiles y con carácter.</p>
+      <a class="cta" href="#contact">HABLEMOS <span>→</span></a>
+    </div>
+
+    <div class="hero__photo">
+      <img class="hero__portrait" src="assets/portrait.png" alt="Santiago Rada"
+           onerror="this.closest('.hero__photo').classList.add('noimg')" />
+      <span class="hero__portrait-fallback mono">TU FOTO<br />assets/portrait.png</span>
+    </div>
+
+    <!-- floating stickers -->
+    <span class="sticker sticker--teal s1">PRODUCT<br />DESIGN</span>
+    <span class="sticker sticker--pink s2">UX / UI<br />EXPERIENCE</span>
+    <span class="sticker sticker--yellow s3">FRONT—END<br />DEV ✦</span>
+    <span class="sticker sticker--orange s4">EDUCATOR<br />→ +5000</span>
+    <span class="sticker sticker--mint s5">MENTOR<br />⌾ '25</span>
+
+    <div class="hero__scrollhint mono">SCROLL ↓</div>
+  </section>
+
+  </div><!-- /.hero-screen -->
+
+  <!-- ===================== SECTION 1 — PRODUCTS ===================== -->
+  <section class="horizontal" id="products" data-hsection>
+    <div class="h-sticky">
+      <div class="h-track">
+        <div class="h-intro">
+          <span class="sticker sticker--teal static">CREADOS<br />POR MÍ</span>
+          <h2 class="h-title">Productos<br />propios</h2>
+          <p class="h-sub">01 — Cosas que imaginé, diseñé y llevé a la vida.</p>
+          <span class="mono dim">Deslizá →</span>
+        </div>
+
+        <article class="card card--teal"
+          data-web="https://santiagorada.com/tori/"
+          data-github="https://github.com/SantiRada/Tori"
+          data-desc="Herramienta de escritorio para gestionar el tiempo de concentración de forma consciente. Mide sesiones de trabajo profundo, promueve hábitos sostenibles y tiene un SDK para plugins externos.">
+          <span class="card__num">01</span>
+          <h3 class="card__name">Tori</h3>
+          <span class="card__tag">Productividad</span>
+        </article>
+
+        <article class="card card--pink"
+          data-web="https://santiagorada.com/luma"
+          data-github="https://github.com/SantiRada/Luma"
+          data-desc="Launcher de escritorio minimalista y extensible, con atajos globales, plugins y una store para potenciar flujos de trabajo en segundos.">
+          <span class="card__num">02</span>
+          <h3 class="card__name">Luma</h3>
+          <span class="card__tag">Launcher</span>
+        </article>
+
+        <article class="card card--yellow"
+          data-web="https://soraq.app/"
+          data-github="https://github.com/SantiRada/Soraq"
+          data-desc="Plataforma de UX Research para Card Sorting y Tree Testing. Valida arquitecturas de información con clustering automático, matrices de similitud y análisis de dendrogramas. Sin registro para participantes.">
+          <span class="card__num">03</span>
+          <h3 class="card__name">Soraq</h3>
+          <span class="card__tag">UX Research</span>
+        </article>
+
+        <article class="card card--mint"
+          data-web="https://santiagorada.com/ds/"
+          data-github="https://github.com/SantiRada/DS-Engine"
+          data-desc="Colección de herramientas para generar Design Systems listos para usar. Componentes, variables y estilos que aceleran el flujo de trabajo de diseño y desarrollo desde cero.">
+          <span class="card__num">04</span>
+          <h3 class="card__name">DS<br />Engine</h3>
+          <span class="card__tag">Design System</span>
+        </article>
+
+        <article class="card card--orange"
+          data-web="https://santiagorada.com/vela-studio"
+          data-github="https://github.com/SantiRada/VelaStudio"
+          data-desc="Transcripción, traducción y doblaje de video — todo local, sin suscripciones. Whisper transcribe, Groq traduce a 13 idiomas y Edge TTS (o tu propia voz clonada) genera el audio doblado. Incluye editor de subtítulos, avatares de voz y exportación en SRT, VTT y MP3.">
+          <span class="card__num">05</span>
+          <h3 class="card__name">Vela<br />Studio</h3>
+          <span class="card__tag">App de escritorio</span>
+        </article>
+
+        <article class="card card--teal"
+          data-web="https://soraq.app/nastik/"
+          data-github="https://github.com/SantiRada/Nastik"
+          data-desc="PWA de fitness personal con IA. Crea rutinas desde texto o voz, guía cada sesión paso a paso y aprende del historial del usuario. Funciona con Groq + Whisper y se instala como app nativa.">
+          <span class="card__num">06</span>
+          <h3 class="card__name">Nastik</h3>
+          <span class="card__tag">Fitness · IA</span>
+        </article>
+
+        <article class="card card--pink"
+          data-web="https://santiagorada.com/santa-secreto"
+          data-github="https://github.com/SantiRada/Santa-Secreto"
+          data-desc="Web para organizar el amigo invisible. Creás una sala, cargás los participantes y la ruleta asigna automáticamente sin que nadie vea los resultados de los demás. Sin registro.">
+          <span class="card__num">07</span>
+          <h3 class="card__name">Santa<br />Secreto</h3>
+          <span class="card__tag">Web App</span>
+        </article>
+
+        <article class="card card--yellow"
+          data-github="https://github.com/SantiRada/figma-plugins"
+          data-desc="Colección de 12 plugins para Figma. 5 de ellos forman parte de DS Engine. El resto incluye Background Computer, Change Font, Divisor for Fidelity, Laws of UX, Remove Auto Layout y UI Localization Report. Cada uno resuelve una fricción concreta del flujo de diseño.">
+          <span class="card__num">08</span>
+          <h3 class="card__name">Figma<br />Plugins</h3>
+          <span class="card__tag">12 plugins ✦</span>
+        </article>
+
+        <article class="card card--muted"
+          data-web="https://github.com/SantiRada/BG-Creator"
+          data-github="https://github.com/SantiRada/BG-Creator"
+          data-desc="Generador de fondos para uso local. Crea backgrounds con patrones, colores, gradientes, noise y texturas. Exporta assets listos para Figma o web sin depender de herramientas externas.">
+          <span class="card__num">09</span>
+          <h3 class="card__name">BG—<br />Creator</h3>
+          <span class="card__tag">Utilidad</span>
+        </article>
+
+        <div class="h-end mono">FIN 01 / 03</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== SECTION 2 — BRANDS ===================== -->
+  <section class="horizontal alt" id="brands" data-hsection>
+    <div class="h-sticky">
+      <div class="h-track">
+        <div class="h-intro">
+          <span class="sticker sticker--pink static">DISEÑO<br />UX / UI</span>
+          <h2 class="h-title dark">Marcas &amp;<br />clientes</h2>
+          <p class="h-sub dark">02 — Empresas para las que diseñé experiencias.</p>
+          <span class="mono dim dark">Deslizá →</span>
+        </div>
+
+        <article class="brand-card" data-web="https://fundamind.org.ar" data-desc="Infraestructura y rediseño visual de sectores particulares, enfocado en UX y optimización de rendimiento en WordPress."><span class="brand-card__num">01</span><h3>fundamind</h3><span class="brand-card__tag">UX / UI</span></article>
+        <article class="brand-card" data-web="https://bancociudad.com.ar/" data-desc="Capacitación empresarial y mentoría del equipo UX del banco público porteño, con enfoque en el uso de Figma y plataformas de diseño para el trabajo colaborativo con desarrollo."><span class="brand-card__num">02</span><h3>banco<br />ciudad</h3><span class="brand-card__tag">UX / UI</span></article>
+        <article class="brand-card" data-soon data-desc="Aplicación mobile que conecta a los clientes con su próximo inmueble. Un espacio donde inmobiliarias y clientes cumplen sus objetivos en un solo swipe, con una interfaz personalizada según el perfil."><span class="brand-card__num">03</span><h3>homify</h3><span class="brand-card__tag">UX / UI</span></article>
+        <article class="brand-card" data-soon data-desc="Obra social digital que elimina las salas de espera, las recetas en papel y las largas filas para solicitar turnos."><span class="brand-card__num">04</span><h3>zeta<br />salud</h3><span class="brand-card__tag">UX / UI</span></article>
+        <article class="brand-card" data-web="https://lunico.com.ar" data-desc="Marca de cajas navideñas donde trabajé en el rediseño de la home, con el objetivo de mejorar las conversiones y el scrolling en los productos."><span class="brand-card__num">05</span><h3>lunico</h3><span class="brand-card__tag">UX / UI</span></article>
+        <article class="brand-card" data-web="https://monicadevincenzi.com.ar" data-desc="Inmobiliaria marplatense que necesitaba iniciar su presencia digital para llegar a más público. Diseñé, preparé, iteré, programé y lancé su propuesta web completa."><span class="brand-card__num">06</span><h3>monica<br />devincenzi</h3><span class="brand-card__tag">UX / UI</span></article>
+
+        <div class="h-end mono dark">FIN 02 / 03</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== SECTION 3 — DEV ===================== -->
+  <section class="horizontal" id="dev" data-hsection>
+    <div class="h-sticky">
+      <div class="h-track">
+        <div class="h-intro">
+          <span class="sticker sticker--orange static">CÓDIGO<br />&amp; DEV</span>
+          <h2 class="h-title">Desarrollo<br />web</h2>
+          <p class="h-sub">03 — Productos donde puse las manos en el código.</p>
+          <span class="mono dim">Deslizá →</span>
+        </div>
+
+        <article class="card card--mint"
+          data-web="https://varbikes.com.ar"
+          data-desc="Concesionario de motocicletas de Mar del Plata. Este fue de mis primeros trabajos en la industria (merece un rediseño en breves), junto al equipo de Varbikes lanzamos su web comercial.">
+          <span class="card__num">01</span>
+          <h3 class="card__name">Var—<br />bikes</h3>
+          <span class="card__tag">Frontend Dev</span>
+        </article>
+
+        <article class="card card--teal"
+          data-web="https://monicadevincenzi.com.ar"
+          data-desc="Inmobiliaria marplatense que necesitaba iniciar su presencia digital para llegar a más público. Diseñé, preparé, iteré, programé y lancé su propuesta web completa.">
+          <span class="card__num">02</span>
+          <h3 class="card__name">monica<br />devincenzi</h3>
+          <span class="card__tag">Frontend Dev</span>
+        </article>
+
+        <article class="card card--pink"
+          data-web="https://github.com/SantiRada/WeakPoint"
+          data-desc="Unificando mi labor como desarrollador con los videojuegos: Weak Point es un plugin desarrollado en entorno JAVA para el videojuego Hytale. El cliente, francés, me contactó via Discord para este servicio utilizable en su servidor.">
+          <span class="card__num">03</span>
+          <h3 class="card__name">Weak<br />Point</h3>
+          <span class="card__tag">Dev</span>
+        </article>
+
+        <article class="card card--yellow"
+          data-web="https://github.com/SantiRada/Countertale"
+          data-desc="Desarrollado integramente en JAVA y con mucha lectura de documentación, este proyecto es un plugin complejo para el videojuego Hytale. El cliente, escocés, me contactó vía Discord para llevar a cabo esta idea en su servidor."
+        >
+          <span class="card__num">04</span>
+          <h3 class="card__name">Counter—<br />tale</h3>
+          <span class="card__tag">Dev</span>
+        </article>
+
+        <article class="card card--orange"
+          data-web="https://github.com/SantiRada/role-system"
+          data-desc="Durante este desarrollo, otro plugin JAVA para el videojuego Hytale, tuve que crear sistemas desde cero con matemáticas complejas calculando distancias, rotaciones y posicionamiento tridimensional."
+        >
+          <span class="card__num">05</span>
+          <h3 class="card__name">Role<br />System</h3>
+          <span class="card__tag">Dev</span>
+        </article>
+
+        <div class="h-end mono">FIN 03 / 03</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== TEACHING / STATS ===================== -->
+  <section class="teach" id="teach">
+    <div class="teach__grid" aria-hidden="true"></div>
+    <div class="teach__head">
+      <span class="sticker sticker--mint static">EDUCA—<br />CIÓN</span>
+      <h2>También<br />enseño.</h2>
+    </div>
+    <div class="teach__body">
+      <ul class="teach__list">
+        <li>
+          <span class="teach__k"><span class="teach__org">UTN</span> · Profesor</span>
+          <span class="teach__v">Docente universitario hace <b>4 años</b>.</span>
+        </li>
+        <li>
+          <span class="teach__k"><span class="teach__org">Coderhouse</span> · Profesor</span>
+          <span class="teach__v">Enseñé durante <b>3 años</b> (finalizado en 2024).</span>
+        </li>
+        <li>
+          <span class="teach__k"><span class="teach__org">Mentor empresarial</span></span>
+          <span class="teach__v">Acompaño equipos y empresas en producto y diseño.</span>
+        </li>
+      </ul>
+      <div class="teach__stats">
+        <div class="teach__stat teach__stat--alt">
+          <span class="teach__big">+8</span>
+          <span class="teach__cap mono">años en la industria UX/UI</span>
+        </div>
+        <div class="teach__stat">
+          <span class="teach__big">+5000</span>
+          <span class="teach__cap mono">alumnos formados</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CONTACT / MAIL ===================== -->
+  <section class="contact" id="contact">
+    <div class="contact__photo">
+      <img src="assets/santiago-rada.png" alt="Santiago Rada" onerror="this.parentElement.classList.add('noimg')" />
+      <span class="contact__ph-fallback mono">SANTIAGO<br />RADA</span>
+    </div>
+    <div class="contact__body">
+      <p class="contact__kicker mono">¿Trabajamos juntos?</p>
+      <h2 class="contact__title">Escribime.</h2>
+      <a class="contact__mail" href="mailto:santynrada@gmail.com">santynrada@gmail.com <span>→</span></a>
+      <div class="contact__meta">
+        <span class="mono">Product Designer</span>
+        <span class="mono">Frontend Dev</span>
+        <span class="mono">Educator</span>
+      </div>
+    </div>
+    <span class="sticker sticker--yellow c1">PONTE EN<br />CONTACTO ✦</span>
+  </section>
+
+  <footer class="foot">
+    <span class="mono">Santiago Rada</span>
+    <span class="mono dim">Design & Product</span>
+    <a class="mono" href="#top">VOLVER ARRIBA ↑</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
